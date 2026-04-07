@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="icon/food.jpg" type="image/x-icon">
+</head>
+
+<body>
+    <header>
+        <h1>Tamil Nadu Tourism</h1>
+        <nav>
+            <a href="index.html" class="active">Home</a>
+            <a href="places.html" class="active">Places</a>
+            <a href="food.html" class="active">Food</a>
+            <a href="temples.html" class="active">Temples</a>
+        </nav>
+    </header>
+    <input type="text" id="search" placeholder="Search place..." onkeyup="searchPlace()">
+    <h2>Famous Foods</h2>
+    <h3> BreakFast</h3>
+    <div class="card" onclick="showMessage('Idly')">
+        <img src="food/idly.jpg" alt="food/idly.jpg" style="width:100%">
+        <h3>Idly</h3>
+    </div>
+
+    <div class="card" onclick="showMessage('Dosa')">
+        <img src="food/dosa.jpg" alt="food/dosa.jpg" style="width:100%">
+        <h3>Dosa</h3>
+    </div>
+    <div class="card" onclick="showMessage('Pongal')">
+        <img src="food/pongal.jpg" alt="food/pongal.jpg" style="width:100%">
+        <h3>Pongal</h3>
+    </div>
+
+    <div class="card" onclick="showMessage('Filter Coffee')">
+        <img src="food/coffee.jpg" alt="food/coffee.jpg" style="width:100%">
+        <h3>Filter Coffee</h3>
+    </div>
+
+
+
+    <h3>Main Course</h3>
+
+    <div class="card" onclick="showMessage('Rice')">
+        <img src="food/rice.jpg" alt="food/rice.jpg" style="width:100%">
+        <h3>sambar Rice</h3>
+    </div>
+
+    <div class="card" onclick="showMessage('Curd Rice')">
+        <img src="food/curdrice.jpg" alt="food/curdrice.jpg" style="width:100%">
+        <h3>Curd Rice</h3>
+    </div>
+
+    <div class="card" onclick="showMessage('Chettinadu Biriyani')">
+        <img src="food/chettinadubiriyani.jpg" alt="food/chettinadubiriyani.jpg" style="width:100%">
+        <h3>Chettinadu Biriyani</h3>
+    </div>
+
+    <h3>Non-Veg</h3>
+
+    <div class="card" onclick="showMessage('Chettinadu Pepper Chicken')">
+        <img src="food/chettinadchicken.jpg" alt="food/chettinadchicken.jpg" style="width:100%">
+        <h3>Chettinadu Chicken</h3>
+    </div>
+
+    <div class="card" onclick="showMessage('Chettinadu Mutton Curry')">
+        <img src="food/chettinadumutton.jpg" alt="food/chettinadumutton.jpg" style="width:100%">
+        <h3>Chettinadu Mutton Curry</h3>
+    </div>
+
+    <div class="card" onclick="showMessage('Nethili Fry')">
+        <img src="food/nethili.jpg    " alt="food/nethili.jpg" style="width: 100%">
+        <h3>Nethili Fry</h3>
+    </div>
+
+    <div class="card" onclick="showMessage('Chicken Chinthamani')">
+        <img src="food/chickenchinthamani.jpg" alt="food/chickenchinthamani.jpg" style="width:100%">
+        <h3>Chicken Chinthamani</h3>
+    </div>
+     <footer>
+        <p>© 2026 Tamil Nadu Tourism | Developed by ARUNRAJ</p>
+    </footer>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
